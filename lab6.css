@@ -1,17 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
- <canvas id="canvas" width="400" height="400"></canvas>
+function verificar() {
+  let numeroAleatorio = Math.random();
+  let numeroGerado = Math.floor(numeroAleatorio * 10);
 
-<a href="xedni.html" class="botao1"> PRÓXIMA PÁGINA</a>
+  console.log("Número gerado pelo sistema:", numeroGerado); // <-- linha nova
 
-<a href="projects.html" class="botao"> CLIQUE AQUI PARA VOLTAR</a>
- <script src="canvas.js"></script>
-</body>
-</html>
+  let entrada = document.getElementById("entrada").value;
+
+  if (entrada > numeroGerado) {
+    document.getElementById("resultado").innerHTML = "Seu número é MAIOR";
+    document.getElementById("container").style.setProperty("background-color", "red");
+  }
+  else if (entrada < numeroGerado) {
+    document.getElementById("resultado").innerHTML = "Seu número é MENOR";
+    document.getElementById("container").style.setProperty("background-color", "red");
+  }
+  else {
+    document.getElementById("resultado").innerHTML = "Você ACERTOU!";
+    document.getElementById("container").style.setProperty("background-color", "green");
+  }
+}
