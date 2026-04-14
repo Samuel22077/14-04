@@ -1,21 +1,25 @@
-function verificar() {
-  let numeroAleatorio = Math.random();
-  let numeroGerado = Math.floor(numeroAleatorio * 10);
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="guess.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
 
-  console.log("Número gerado pelo sistema:", numeroGerado); // <-- linha nova
+<h1>Jogo de Adivinhação</h1>
 
-  let entrada = document.getElementById("entrada").value;
+<div class="digite">
+<input type="number" id="entrada" placeholder="Digite um número">
+<button onclick="verificar()">Verificar</button>
+</div>
 
-  if (entrada > numeroGerado) {
-    document.getElementById("resultado").innerHTML = "Seu número é MAIOR";
-    document.getElementById("container").style.setProperty("background-color", "red");
-  }
-  else if (entrada < numeroGerado) {
-    document.getElementById("resultado").innerHTML = "Seu número é MENOR";
-    document.getElementById("container").style.setProperty("background-color", "red");
-  }
-  else {
-    document.getElementById("resultado").innerHTML = "Você ACERTOU!";
-    document.getElementById("container").style.setProperty("background-color", "green");
-  }
-}
+<p id="resultado"></p>
+
+</div>
+    
+<script src="guess.js" type="text/javascript"> </script>
+</body>
+</html>

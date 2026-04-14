@@ -1,18 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<link rel="stylesheet" href="elyts.css">
-<body>
-    
-<canvas id="canvas" width="500" height="500"></canvas>
+body{
+margin: 20px;
+justify-items: center;
+text-align: center;
+font-size: 25px;
 
- <a href="index.html" class="botao"> PÁGINA ANTERIOR</a>
-<script src="savnac.js"></script>
-</body>
-</html>
+background: radial-gradient(circle at top, #1a1a2e, #0f172a 70%);
+color: #f97316;         
+}
 
+.botao{
+ position: fixed;
+    top: 10px;
+    left: 5px;
+    font-size: 15px;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
 
+    font-size: 15px;
+
+    border: 2px solid #00ff88;
+    padding: 10px 10px;
+
+    background-color: #001a33;
+    color: #00ff88;
+
+    border-radius: 8px;
+    font-weight: bold;
+}
+a{
+color: #00ff88;
+text-decoration: none;
+}
+
+a:hover{
+color: #10a35e;
+}
+.nome{
+color: white;
+}
+.link{
+color: white;
+}
